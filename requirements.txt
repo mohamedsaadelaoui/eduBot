@@ -1,0 +1,13 @@
+﻿langchain
+langchain-community
+langchain-openai
+openai
+sentence-transformers
+chromadb
+pymupdf
+python-docx
+streamlit
+streamlit-chat
+python-dotenv
+tqdm
+tiktoken

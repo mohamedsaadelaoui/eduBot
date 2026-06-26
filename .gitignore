@@ -1,0 +1,48 @@
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers compilés
+*.so
+
+# Distribution et packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Fichiers de logs
+*.log
+
+# Fichiers d'environnement
+.env
+.env.*
+
+# Fichiers de configuration IDE
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+
+# SQLite
+*.sqlite3
+db.sqlite3
